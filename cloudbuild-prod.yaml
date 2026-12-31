@@ -24,7 +24,7 @@ steps:
       - --region=$_CLOUD_RUN_REGION
       - --platform=managed
       - --allow-unauthenticated
-      - --memory=256Mi
+      - --memory=512Mi
       - --cpu=1
       - --min-instances=0
       - --max-instances=2
