@@ -1,0 +1,23 @@
+{
+  "name": "dailyscore-analytics",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "esbuild client/ledger.jsx --bundle --outfile=public/ledger.js --format=iife --jsx=automatic --target=es2022 --minify --define:process.env.NODE_ENV=\\\"production\\\"",
+    "start": "npm run build && node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@tanstack/react-table": "^9.3.1",
+    "geoip-lite": "^1.4.10",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12"
+  }
+}
